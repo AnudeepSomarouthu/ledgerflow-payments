@@ -1,0 +1,38 @@
+# Build outputs
+target/
+node_modules/
+dist/
+build/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+*.class
+*.jar
+*.war
+*.ear
+!.gitkeep
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Env / secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.yml
+application-local.properties
+
+# Docker
+.docker/
